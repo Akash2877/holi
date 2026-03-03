@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Holi My Love</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Dancing+Script:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Animated Gradients -->
+    <div class="bg-gradients">
+        <div class="color-blob pink"></div>
+        <div class="color-blob yellow"></div>
+        <div class="color-blob purple"></div>
+        <div class="color-blob orange"></div>
+        <div class="color-blob light-blue"></div>
+    </div>
+
+    <!-- Screen Flash for Surprise -->
+    <div id="full-color-burst" class="hidden"></div>
+
+    <!-- Intro Screen -->
+    <section id="landing-section" class="screen active">
+        <div class="glass-card">
+            <h1>Happy Holi My Love ❤️</h1>
+            <p class="subtext">You are the most beautiful color of my life</p>
+            <button id="enter-btn">Enter ❤️</button>
+        </div>
+    </section>
+
+    <!-- Main Content Screen (Hidden Initially) -->
+    <section id="main-section" class="screen hidden smooth-scroll">
+
+        <!-- Video Section -->
+        <div class="section-container">
+            <div class="glass-card gallery-card">
+                <h2>Our Beautiful Memories 💕</h2>
+                <div class="video-container">
+                    <!-- User should replace src with their own video -->
+                    <video id="memory-video" autoplay loop muted playsinline>
+                        <source src="holi.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+
+        <!-- Love Message Section -->
+        <div class="section-container">
+            <div class="glass-card message-card" id="message-container">
+                <p class="fade-in-text">
+                    "This Holi, I just want to fill your life with happiness, love, and colors. You mean everything to
+                    me ❤️"
+                </p>
+            </div>
+        </div>
+
+        <!-- Surprise Section -->
+        <div class="section-container">
+            <div class="glass-card interactive-card">
+                <button id="surprise-btn" class="glow-btn">Click for Surprise 🎁</button>
+            </div>
+        </div>
+
+        <!-- Surprise Popup Full Screen -->
+        <div id="surprise-popup" class="hidden fullscreen-popup">
+            <h2 class="popup-text">Happy holi meri wify❤️ meri bachi<br>
+                Thanku meri zindagi mai khushiyon ke rang bharne ke liye meri zindagi ka sabse khubsurat rang ho ap is
+                rang mai hi ranga rehna chahta hu hmesha mai<br> love you so much
+                Apko or hmari poori family ko meri taraf se holi ki bohat bohat mubarak sab khush rhe enjoy kre zindagi
+                rangeen rhe❤
+                Thanku so much 💋❤️</h2>
+            <div class="popup-color-splash pink-splash"></div>
+            <div class="popup-color-splash yellow-splash"></div>
+            <div class="popup-color-splash blue-splash"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>Made with ❤️ just for you</p>
+        </footer>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
